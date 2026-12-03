@@ -4,6 +4,12 @@ This is a project I'm currently working on to learn PyTorch and get a better und
 
 The goal is to train a neural network to control a robot and cover an entire room. For now, I'm using a 5x5 grid with no obstacles.
 
+## V1 Demonstration
+
+| Successful run (100%) | Failed run (92%) |
+|:---:|:---:|
+| ![](media/success.gif) | ![](media/failure.gif) |
+
 ## Environment
 
 Each cell in the grid is represented by a 0 or 1 depending on whether the robot has visited it.
@@ -100,7 +106,6 @@ The starting position can be changed in `visualize.py` to observe how the networ
 ## Next steps
 
 - Figure out how to prevent the robot from getting stuck
-- Visualize the robot's movement using Matplotlib
 - Introduce obstacles into the environment
 - Try reinforcement learning
 
