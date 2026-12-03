@@ -49,12 +49,30 @@ The network achieved full coverage from all 20 training positions and 2 of the 5
 
 The main issue right now is that in some simulations, the robot repeatedly moves back and forth between two cells without increasing its coverage. I think the robot getting stuck might be a limitation of imitation learning. Since the network was trained on the teacher's decisions, it might not know what to do when it makes a mistake and ends up in a state it hasn't seen during training. I want to look into this more before moving on to V2.
 
+## Visualization
+
+I used Matplotlib to visualize the robot's movement and see what happens when the network makes a wrong decision.
+
+White cells represent unvisited cells.
+
+Green cells represent visited cells.
+
+The blue dot represents the robot's current position.
+
+The visualization also displays the number of steps taken and the current coverage percentage.
+
 ## Running the project
 
 Install the dependencies:
 
 ```bash
-pip install torch numpy
+pip install torch numpy matplotlib
+```
+
+On Ubuntu, install Tkinter for the visualization:
+
+```bash
+sudo apt install python3-tk
 ```
 
 Generate the dataset and train the network:
@@ -70,6 +88,14 @@ Run the simulation and evaluate the network:
 python3 simulate.py
 python3 evaluate.py
 ```
+
+Visualize the robot's movement:
+
+```bash
+python3 visualize.py
+```
+
+The starting position can be changed in `visualize.py` to observe how the network performs from different positions.
 
 ## Next steps
 
